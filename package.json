@@ -1,0 +1,30 @@
+{
+  "name": "prompt-section-router",
+  "version": "1.0.0",
+  "description": "Zero-dependency per-turn system prompt router with clause-level negation filtering, bilingual word-boundary matching, and follow-up inheritance. Cuts system prompt tokens by up to 90%.",
+  "keywords": [
+    "llm",
+    "prompt-engineering",
+    "system-prompt",
+    "token-optimization",
+    "agent",
+    "router"
+  ],
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
