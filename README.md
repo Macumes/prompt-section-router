@@ -1,5 +1,9 @@
 # prompt-section-router
 
+[English](./README.en.md) | **简体中文**
+
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Node](https://img.shields.io/badge/node-%3E%3D18-green.svg) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+
 一个**零依赖、按轮动态路由 System Prompt** 的轻量库。把几十 KB 的大型系统提示词拆成「常驻核心段 + 按需规则段」，每轮只发送与当前用户消息相关的分段，日常闲聊可节省 **70%–90%** 的系统提示词 Token。
 
 ## 核心特性
